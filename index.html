@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çiçek Dünyası</title>
+
+    <style>
+    
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdf6f9;
+            color: #333; 
+        }
+
+        
+        header {
+            background-color: #d81b60; 
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none; 
+            margin: 0 15px; 
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline; 
+        }
+
+        
+        .karsilama {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #fce4ec;
+        }
+
+      
+        .cicekler-kapsayici {
+            justify-content: center; 
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px 20px;
+        }
+
+        .kart {
+            background-color: white;
+            border: 1px solid #f8bbd0; 
+            border-radius: 10px; 
+            padding: 15px; 
+        }
+
+        
+        .cicek-simge {
+            font-size: 60px;
+            margin: 10px 0;
+        }
+
+        
+        .fiyat {
+            color: #2e7d32;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+  
+    <header>
+        <h1> Çiçek Dünyası </h1>
+        <nav>
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#cicekler">Çiçeklerimiz</a>
+            <a href="#iletisim">İletişim</a>
+        </nav>
+    </header>
+
+    
+    <section id="anasayfa" class="karsilama">
+        <h2>Sevdiklerinize En Taze Çiçekler</h2>
+        <p>Özel günleriniz için özenle hazırlanan rengarenk çiçek buketleri.</p>
+    </section>
+
+    
+    <section id="cicekler" class="cicekler-kapsayici">
+       
+        <div class="kart">
+            
+            <h3>Kırmızı Gül</h3>
+            <p>Aşkın ve tutkunun simgesi taze kırmızı güller.</p>
+            <p class="fiyat">250 TL</p>
+        </div>
+
+        
+        <div class="kart">
+           
+            <h3>Papatya Buketi</h3>
+            <p>Baharın neşesini evinize getiren taze papatyalar.</p>
+            <p class="fiyat">180 TL</p>
+        </div>
+
+        <div class="kart">
+       
+            <h3>Beyaz Orkide</h3>
+            <p>Zarif görünümüyle uzun ömürlü salon çiçeği.</p>
+            <p class="fiyat">450 TL</p>
+        </div>
+
+        
+        <div class="kart">
+           
+            <h3>Pembe Lale</h3>
+            <p>Zarif ve sade görünümüyle özel gün hediyesi.</p>
+            <p class="fiyat">200 TL</p>
+        </div>
+
+    </section>
+
+   
+    <footer id="iletisim">
+        <h3>İletişim</h3>
+        <p>Adres: bilecik/söğüt </p>
+        <p>Telefon: 0555 123 45 67</p>
+    </footer>
+
+</body>
+</html>
